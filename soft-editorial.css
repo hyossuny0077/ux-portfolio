@@ -1,0 +1,22 @@
+/* Soft editorial — portfolio chrome only; original artwork unchanged. */
+@media screen {
+:root,body,main:not(.page){color-scheme:light;--paper:#FAF8F5;--ink:#34312F;--muted:#625B55;--line:#D5CEC7;--green:#34312F;--mint:#D9DFCF;--mint-light:#D9DFCF;--mint-mid:#CFDCE7;--background:#FAF8F5;--foreground:#34312F;--card:#FAF8F5;--card-foreground:#34312F;--popover:#FAF8F5;--popover-foreground:#34312F;--primary:#34312F;--primary-foreground:#FAF8F5;--secondary:#EBDDD5;--secondary-foreground:#34312F;--muted-foreground:#625B55;--accent:#D9DFCF;--accent-foreground:#34312F;--border:#D5CEC7;--input:#D5CEC7;--ring:#625B55;--annotation:#625B55;--annotation-foreground:#FAF8F5;--chart-1:#34312F;--chart-2:#C8BCD4;--chart-3:#CFDCE7;--chart-4:#D9DFCF;--chart-5:#EBDDD5}
+body,main:not(.page),footer,.site-header,.case-toc{background:#FAF8F5!important;color:#34312F!important}
+.site-header,.site-header .case-subnav,.site-header .case-subnav nav,.case-toc,section,.tile,.competency-grid article,.facts div,.project-end,.resource-group,.resource-dialog .rd-section,.career-row,.career-list,.coverage,details{border-color:#D5CEC7!important}
+.site-header .case-subnav{background:#FAF8F5!important;box-shadow:0 12px 32px #34312F15!important}
+.site-header .case-subnav a:hover,.site-header .case-subnav a[aria-current],.site-header nav a.resume-nav:hover{background:#EBDDD5!important}
+.site-header nav a.resume-nav{border-color:#8C8179!important}
+.cta,.cta:hover{background:#34312F!important;color:#FAF8F5!important}.cta:hover{background:#514942!important}
+.tile,.featured,.career-row:first-child,.project-card,.hero .stage{background:transparent!important}
+body[data-page="index"] .project-card img,.feature-visual,body[data-page="novacare"] .case-body .pair img{background:#D9DFCF!important}
+.workflow-art,.workflow-art.workflow-cover{background:#CFDCE7!important}.workflow-art span{background:#FAF8F5!important;border-color:#A6B5C2!important;color:#34312F!important}.workflow-art span:nth-of-type(2){background:#C8BCD4!important;border-color:#A99BB7!important}
+.about-hero{background:#EBDDD5!important}.case-body .case-overview,body[data-page="novacare"] .case-overview{background:#D9DFCF!important}
+.case-toc a[aria-current]{background:#D9DFCF!important;color:#34312F!important;border-color:#34312F!important}
+.tag{background:#EBDDD5!important;color:#34312F!important}
+.wf-mark{background:#CFDCE7!important;color:#34312F!important}.wf-step:nth-child(2) .wf-mark{background:#C8BCD4!important}.wf-step:nth-child(3) .wf-mark{background:#D9DFCF!important}.wf-step:nth-child(4) .wf-mark{background:#EBDDD5!important}
+.workflow-diagram:before{background:#A69E95!important}.track{background:#EBDDD5!important}.track:not(.after) i{background:#A69E95!important}.track.after i{background:#34312F!important}
+.resource-dialog,.resource-dialog .rd-body{background:#FAF8F5!important;color:#34312F!important}.resource-dialog .rd-head,#policy-material .rd-head{background:#D9DFCF!important}#strategy-material .rd-head{background:#EBDDD5!important}.rd-footer{background:#EBDDD5!important;color:#625B55!important}.resource-dialog{border-color:#D5CEC7!important;box-shadow:0 18px 70px #34312F30!important}.resource-dialog::backdrop{background:#34312F80!important}.rd-close{background:#FAF8F5!important;color:#34312F!important;border-color:#A69E95!important}.rd-close:hover{background:#EBDDD5!important}body[data-page="novacare"] .rd-trigger{background:#FAF8F5!important;color:#34312F!important;border-color:#8C8179!important}
+body[data-page="resume"] .page{--ink:#34312F;--ink-2:#625B55;--ink-3:#625B55;--line:#D5CEC7;--paper:#FAF8F5;--accent:#34312F;--brand:#34312F;--pkg:#34312F;--accent-soft:#CFDCE7;--brand-soft:#EBDDD5;--pkg-soft:#D9DFCF;background:#FAF8F5!important;color:#34312F!important;box-shadow:0 8px 32px #34312F0D}
+body[data-page="resume"] .coverage .c-brand{background:#EBDDD5!important}body[data-page="resume"] .coverage .c-pkg{background:#D9DFCF!important}body[data-page="resume"] .coverage .c-ux{background:#CFDCE7!important}body[data-page="resume"] .coverage div{color:#34312F!important}body[data-page="resume"] .comp .t-ops{background:#C8BCD4!important;color:#34312F!important}
+.dots button{border-color:#837C74!important}.dots button[aria-pressed=true]{background:#34312F!important}a:focus-visible,button:focus-visible{outline-color:#625B55!important}
+}

@@ -1,0 +1,41 @@
+/* Dark editorial refinement: screen-only, preserve source artwork and print. */
+@media screen {
+:root{color-scheme:light;--paper:#FAF8F5;--ink:#34312F;--muted:#625B55;--line:#D9DFCF;--green:#34312F}
+body,main:not(.page){--paper:#FAF8F5;--ink:#34312F;--muted:#625B55;--line:#D9DFCF}
+body{background:#FAF8F5!important;color:#34312F!important}
+main:not(.page) .eyebrow,.eyebrow,.meta,figcaption{color:#625B55!important}
+.site-header{border-bottom-color:#D9DFCF!important}.site-header nav a.resume-nav{background:transparent!important;border-color:#625B55!important}.site-header nav a.resume-nav:hover{background:#EBDDD5!important}
+.site-header .case-subnav{background:#EBDDD5!important}.site-header .case-subnav a:hover,.site-header .case-subnav a[aria-current]{background:#D9DFCF!important}
+.cta{background:#34312F!important;color:#FAF8F5!important}.cta:hover{background:#625B55!important}
+.tile,.featured,.career-row:first-child{background:transparent!important}.tile{border-color:#D9DFCF!important}
+.workflow-art,.feature-visual,.about-hero,.case-body .case-overview{background:#EBDDD5!important}
+.workflow-art span{background:#EBDDD5!important;border:1px solid #D9DFCF!important;color:#34312F!important}.workflow-art span:nth-of-type(2){background:#D9DFCF!important;border-color:#625B55!important}
+.dots .pause{color:#625B55!important}.dots button:focus-visible,a:focus-visible,button:focus-visible{outline-color:#34312F!important}
+.track{background:#EBDDD5!important}.track:not(.after) i{background:#837C74!important}.track.after i{background:#34312F!important}
+.case-toc a[aria-current]{background:#EBDDD5!important;color:#34312F!important;border-color:#34312F!important}
+.resource-dialog,.resource-dialog .rd-head{background:#EBDDD5!important}.resource-dialog .rd-body{background:#FAF8F5!important}.rd-footer{background:#EBDDD5!important;color:#625B55!important;border-color:#D9DFCF!important}
+/* Home: quiet gallery, emphasize project artwork */
+body[data-page="index"] .hero .stage{background:transparent!important}
+body[data-page="index"] .project-card{background:transparent!important}
+body[data-page="index"] .project-card img{background:#EBDDD5!important}
+body[data-page="index"] .competency-grid .number{color:#625B55!important}
+/* Case study: keep real device UI colors intact; distinguish evidence from narrative */
+body[data-page="novacare"] .case-overview{background:#EBDDD5!important}
+body[data-page="novacare"] .case-body .pair img{background:#EBDDD5!important}
+body[data-page="novacare"] .case-body .case-note{background:transparent!important;color:#625B55!important}
+body[data-page="novacare"] .rd-trigger{background:#EBDDD5!important;color:#34312F!important;border-color:#625B55!important}
+/* Resume: editorial document, not a stack of dark cards */
+body[data-page="resume"] .page{--ink:#34312F;--ink-2:#625B55;--ink-3:#625B55;--line:#D9DFCF;--paper:#EBDDD5;--accent:#34312F;--brand:#34312F;--pkg:#625B55;background:#EBDDD5!important;color:#34312F!important}
+body[data-page="resume"] .page header{background:transparent!important;border-bottom:1px solid #D9DFCF;padding:0 0 24px!important}
+body[data-page="resume"] .comp article{background:transparent!important}
+body[data-page="resume"] .coverage div{background:#FAF8F5!important}
+body[data-page="resume"] .track{background:transparent!important}
+body[data-page="resume"] .headline em{background:none;text-decoration:underline;text-decoration-color:#625B55;text-underline-offset:5px}
+body[data-page="resume"] .page a{color:inherit}
+}
+@media print {
+body[data-page="resume"]{color:#16181d!important;background:#fff!important;--ink:#16181d;--ink-2:#4a4f5a;--ink-3:#60646c;--line:#d5d5d5}
+body[data-page="resume"] .page{--ink:#16181d;--ink-2:#4a4f5a;--ink-3:#60646c;--line:#d5d5d5;--accent:#16181d;--brand:#16181d;--pkg:#16181d;--accent-soft:#f1f1f1;--brand-soft:#f1f1f1;--pkg-soft:#f1f1f1;background:#fff!important;color:#16181d!important}
+body[data-page="resume"] .headline em{background:none}
+body[data-page="resume"] .t-ops{background:#f1f1f1;color:#333}
+}
